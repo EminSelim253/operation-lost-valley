@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#111710">
+<title>Operation: Lost Valley</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="game"></div>
+<div id="hud" class="hidden">
+  <header><div class="logo">OPERATION <b>LOST VALLEY</b></div><div id="net">BAĞLANIYOR</div></header>
+  <div class="leftInfo"><div id="roomLabel">ODA —</div><div id="playerCount">EKİP 1/5</div><div id="objective">GÖREV: KARAKOLU KONTROL ET</div></div>
+  <div class="rightInfo"><div id="classLabel">PİYADE</div><div class="health"><span id="hpBar"></span></div><small id="hpText">100 HP</small></div>
+  <div id="crosshair">+</div><div id="toast"></div>
+  <div id="mobile">
+    <div id="stick"><div id="knob"></div></div>
+    <div class="actions"><button id="fire">ATEŞ</button><button id="interact">ETKİLEŞ</button><button id="cameraBtn">FPS / TPS</button></div>
+  </div>
+  <div class="desktopHelp">WASD HAREKET · MOUSE KAMERA · SOL TIK ATEŞ · E ETKİLEŞ · V KAMERA</div>
+</div>
+<div id="menu" class="screen">
+ <section class="panel">
+  <div class="eyebrow">CO-OP SURVIVAL · BROWSER MULTIPLAYER</div>
+  <h1>LOST<br><em>VALLEY</em></h1>
+  <p class="intro">Dağların arasında terk edilmiş bir köy. Ekibinle karakoldan çık, bölgeyi keşfet ve hayatta kal.</p>
+  <label>SINIFINI SEÇ</label>
+  <div class="classes">
+   <button class="class active" data-class="Piyade"><b>PİYADE</b><small>Dengeli ekip üyesi</small></button>
+   <button class="class" data-class="Keskin Nişancı"><b>KESKİN NİŞANCI</b><small>Uzun menzil</small></button>
+   <button class="class" data-class="Tanksavar"><b>TANKSAVAR</b><small>Ağır destek</small></button>
+   <button class="class" data-class="Helikopter Pilotu"><b>PİLOT</b><small>Hava aracı rolü</small></button>
+   <button class="class" data-class="Uçaksavar"><b>UÇAKSAVAR</b><small>Hava savunma rolü</small></button>
+  </div>
+  <label>ODA KODU</label><div class="roomRow"><input id="room" maxlength="20" value="VALLEY-01"><button id="randomRoom">RASTGELE</button></div>
+  <button id="join" class="primary">OPERASYONA KATIL</button>
+  <button id="invite" class="invite">DAVET LİNKİNİ KOPYALA</button>
+  <div id="error"></div>
+  <small class="foot">Arkadaşınla aynı oda kodunu paylaş. Mobil ve masaüstü tarayıcılar desteklenir.</small>
+ </section>
+</div>
+<script type="module" src="/game.js"></script>
+</body></html>
